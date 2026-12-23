@@ -1,0 +1,44 @@
+STAGE 6 - final solution (setting G + fault detection and exclusion)
+
+Epochs where FDE excluded at least one satellite: 247
+
+Availability and geometry
+  solved epochs 1939/1945 (99.7 %)
+  satellites used: min 6, median 27, max 32   (GPS+QZSS median 11, Galileo 7, BeiDou 9)
+  PDOP: median 1.17, 95% 2.35, max 6.41
+  HDOP: median 0.60, 95% 1.16, max 2.95
+  VDOP: median 0.99, 95% 2.06, max 5.69
+
+1. Static segment 17:02:16-17:02:58 (std around the segment mean = precision)
+  E: std 1.51 m   (range 7.62 m)
+  N: std 1.14 m   (range 5.93 m)
+  U: std 4.86 m   (range 25.57 m)
+  horizontal std 1.89 m,  3D std 5.21 m
+
+2. High-frequency noise (position minus 11-s moving average), 16:53-17:17, no reference needed
+  E: std 0.92 m
+  N: std 0.72 m
+  U: std 1.98 m
+  horizontal std 1.17 m
+
+(Agreement statistics use receiver hAcc < 5 m only: 62 epochs with a poor reference left out.)
+
+3. Agreement with receiver NAV-PVT (ours - NAV-PVT; reference, NOT ground truth)
+  all epochs  (n = 1855)
+             mean      std      RMS       min       max
+    E       -0.19     3.00     3.01    -22.55    +16.66
+    N       +0.74     2.23     2.35    -25.69    +15.19
+    U       +1.55     5.66     5.87    -24.14    +35.74
+    horizontal RMS 3.82 m, 50% 1.98 m, 95% 6.69 m, max 28.00 m
+    3D RMS 7.00 m
+  16:53-17:17 (after the early-tracking period)  (n = 1446)
+             mean      std      RMS       min       max
+    E       -0.30     2.68     2.70    -22.55    +16.66
+    N       +0.77     2.27     2.39    -25.69    +15.19
+    U       +2.46     4.52     5.14    -20.00    +35.74
+    horizontal RMS 3.61 m, 50% 1.83 m, 95% 5.16 m, max 28.00 m
+    3D RMS 6.28 m
+
+4. Formal precision predicted by least squares (sigma0 x DOP), 16:53-17:17, medians
+  sigma0 4.89 m  ->  horizontal 2.94 m, vertical 4.84 m
+  (compare with the empirical numbers in 2 and 3)

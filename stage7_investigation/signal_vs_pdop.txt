@@ -1,0 +1,10 @@
+epochs compared: 1728
+correlation of horizontal difference with PDOP:      r = +0.24
+correlation of horizontal difference with mean C/N0: r = -0.34
+95 % of |residual| per C/N0 bin (all satellites, all epochs):
+   15-25 dB-Hz:  28.0 m  (2502 residuals)
+   25-30 dB-Hz:  15.2 m  (6717 residuals)
+   30-35 dB-Hz:  10.0 m  (8454 residuals)
+   35-40 dB-Hz:   7.2 m  (11744 residuals)
+   40-45 dB-Hz:   5.2 m  (15309 residuals)
+   45-60 dB-Hz:   5.1 m  (5593 residuals)
